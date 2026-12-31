@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 
 <ModMetaData>
 	<name>Fast Fish Regen</name>
@@ -7,6 +7,7 @@
 
 	<supportedVersions>
 		<li>1.6</li>
+		<li>1.7</li>
 	</supportedVersions>
 
 	<modDependencies>
@@ -28,5 +29,9 @@
 		<li>brrainz.harmony</li>
 	</loadAfter>
 
-	<description>Fast Fish Regen</description>
+	<description>Adjust normal fish recovery from 1× to 80× in Mod Settings. The default is 16×. Requires Odyssey and Harmony.
+1.7 adds multiplier controls and preserves other mods’ positive recovery adjustments.
+
+모드 설정에서 평상시 물고기 재생 속도를 1~80배로 조절합니다. 기본값은 16배이며 Odyssey와 Harmony가 필요합니다.
+1.7에서는 배율을 표시하고 다른 모드가 조정한 양수 재생량에 배율을 적용합니다.</description>
 </ModMetaData>

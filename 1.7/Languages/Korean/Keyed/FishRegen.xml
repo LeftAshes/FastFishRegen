@@ -1,0 +1,6 @@
+<LanguageData>
+  <DoTan_FFR_Speed>물고기 재생 속도: {0}배</DoTan_FFR_Speed>
+  <DoTan_FFR_Vanilla>바닐라 속도로 설정 (1배)</DoTan_FFR_Vanilla>
+  <DoTan_FFR_Default>기본값으로 초기화 (16배)</DoTan_FFR_Default>
+  <DoTan_FFR_Help>평상시 물고기 재생 속도를 1~80배로 조절합니다. 재생 속도를 바꾸는 특수 상황에는 적용되지 않습니다.</DoTan_FFR_Help>
+</LanguageData>

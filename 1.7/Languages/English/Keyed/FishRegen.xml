@@ -1,0 +1,6 @@
+<LanguageData>
+  <DoTan_FFR_Speed>Fish regeneration speed: {0}×</DoTan_FFR_Speed>
+  <DoTan_FFR_Vanilla>Use vanilla speed (1×)</DoTan_FFR_Vanilla>
+  <DoTan_FFR_Default>Reset to default (16×)</DoTan_FFR_Default>
+  <DoTan_FFR_Help>Scales normal fish recovery from 1× to 80×. Game conditions that override recovery are unaffected.</DoTan_FFR_Help>
+</LanguageData>
